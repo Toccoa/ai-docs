@@ -13,6 +13,7 @@ const SECTION_ORDER = [
   'AI Agent 顶级架构师',
   'RAG 学习路线图',
   'AI Agent 效果测评',
+  '提示词工程',
   '每日 AI Agent 技术精选',
   'AI Agent 行业日报',
 ]

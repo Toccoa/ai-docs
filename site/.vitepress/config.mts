@@ -103,6 +103,7 @@ export default defineConfig({
       { text: 'Agent 架构师', link: '/AI Agent 顶级架构师/' },
       { text: 'RAG 学习路线图', link: '/RAG 学习路线图/' },
       { text: 'Agent 效果测评', link: '/AI Agent 效果测评/' },
+      { text: '提示词工程', link: '/提示词工程/' },
       { text: '每日精选', link: '/每日 AI Agent 技术精选/' },
     ],
     sidebar: buildSidebar(),
