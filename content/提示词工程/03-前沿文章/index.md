@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-04（第 003 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [规则级进化：把 Agent 的规则手册当成可评估的种群](2026-12-04/01-race-rule-evolving-playbook.md) | arXiv 2612.03366（Shanghai Jiao Tong University / Peking Union Medical College） | 2026-12-02 | P1-08、P8-06、P2-06、P8-01 |
+| 2 | [轻量证据抽取：把「压到多短」变成「留下哪几条证据」](2026-12-04/02-lean-context-compression.md) | arXiv 2612.03679（Korea University 等） | 2026-12-02 | P8-04、P2-06、P2-09、P2-04 |
+| 3 | [合规的调用也可能越权：MCP 网关看不见的那一半](2026-12-04/03-overreach-mcp-permitted-calls.md) | arXiv 2612.04826（Nguyen Tran Thanh Lam） | 2026-12-03 | P5-02、P7-05、P5-03、P2-08 |
+| 4 | [它说了「这结果有问题」，然后照用不误](2026-12-04/04-corrupted-tool-result-gap.md) | arXiv 2612.04866（Yuze Gao; Yu Yuan） | 2026-12-03 | P5-03、P0-02、P7-02、P6-06 |
+| 5 | [同一个载荷换个入口：攻击面决定成败](2026-12-04/05-multi-surface-attack.md) | arXiv 2612.04309（University of Florida 等） | 2026-12-02 | P7-01、P7-02、P8-01、P7-06 |
+
 ### 2026-12-03（第 002 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
