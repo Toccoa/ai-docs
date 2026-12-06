@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-06（第 005 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [提示词注入是系统级漏洞：2100 次试验里的控制边界失守](2026-12-06/01-prompt-injection-systemic.md) | arXiv 2612.04847（Towson University） | 2026-12-03 | P7-01、P7-02、P7-05、P2-08 |
+| 2 | [MICE：授权了工具调用，不等于授权了设备效果](2026-12-06/02-mcp-device-effect-authorization.md) | arXiv 2612.05686（Shandong University 等） | 2026-12-03 | P5-02、P7-05、P5-03、P9-06 |
+| 3 | [信号，而非判决：把早期约束留在运行时状态里](2026-12-06/03-prismguard-signals-not-verdicts.md) | arXiv 2612.06137（Zhejiang University 等） | 2026-12-03 | P2-05、P5-02、P7-05、P8-04 |
+| 4 | [VeilGRPO：训练时就把工具观测遮住](2026-12-06/04-veilgrpo-observation-masking.md) | arXiv 2612.05497（Anker Innovations） | 2026-12-03 | P5-03、P8-04、P2-05、P2-06 |
+| 5 | [微调何时反超提示词：25–50 个示例之后](2026-12-06/05-icl-saturation-crossover.md) | arXiv 2612.05231（University of Freiburg 等） | 2026-12-03 | P4-02、P0-06、P9-03、P1-08 |
+
 ### 2026-12-05（第 004 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
