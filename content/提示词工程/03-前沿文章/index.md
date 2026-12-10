@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-10（第 009 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [从提示词工程到上下文工程：面向当代 AI 工具的实操指南](2026-12-10/01-prompt-to-context-engineering.md) | arXiv 2612.12444（University of Texas Southwestern Medical Center） | 2026-12-08 | P0-01、P2-01、P2-03、P8-05 |
+| 2 | [Mega-Prompt：能提前装配的上下文，就别让模型自己边找边装](2026-12-10/02-mega-prompt-declarative-assembly.md) | arXiv 2612.08599（University of Otago） | 2026-12-05 | P2-01、P2-03、P2-06、P9-03 |
+| 3 | [Tool-Prune：把工具目录剪到窗口里，还保住前缀缓存](2026-12-10/03-tool-prune-schema-pruning.md) | arXiv 2612.12523 | 2026-12-08 | P5-02、P5-03、P2-07、P9-03 |
+| 4 | [在干净的模型状态上授权 Agent 工具调用](2026-12-10/04-escrow-clean-state-authorization.md) | arXiv 2612.15274 | 2026-12-09 | P7-02、P7-05、P5-02、P2-08 |
+| 5 | [SRGuard：用逐步推理守卫间接提示词注入](2026-12-10/05-srguard-reasoning-guard.md) | arXiv 2612.12436（Harbin Institute of Technology, Shenzhen） | 2026-12-08 | P7-01、P7-02、P5-02、P3-02 |
+
 ### 2026-12-09（第 008 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
