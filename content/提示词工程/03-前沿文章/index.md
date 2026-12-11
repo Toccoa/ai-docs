@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-11（第 010 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [AuthorityKV：压缩缓存时，先保权威再谈显著性](2026-12-11/01-authoritykv-compression.md) | arXiv 2612.14376（Carnegie Mellon University） | 2026-12-09 | P0-03、P2-06、P2-07、P7-02 |
+| 2 | [渗透式转向：不写指令，示例就能把模型带偏](2026-12-11/02-steering-by-osmosis.md) | arXiv 2612.14954（National University of Singapore 等） | 2026-12-09 | P4-01、P4-05、P2-08、P0-02 |
+| 3 | [CATCH：问题还没来，你留下的状态够不够用](2026-12-11/03-catch-trajectory-context.md) | arXiv 2612.15367（Beihang University 等） | 2026-12-09 | P2-05、P8-04、P6-06、P8-05 |
+| 4 | [BadCarrier：赢过检索的不是要投递的那段文字](2026-12-11/04-badcarrier-graphrag-injection.md) | arXiv 2612.14246（Nanjing University of Information Science & Technology） | 2026-12-09 | P7-01、P7-02、P2-04、P7-06 |
+| 5 | [授权不是强制：它拒绝了你的请求，却仍在泄漏你的历史](2026-12-11/05-authorization-not-enforcement.md) | arXiv 2612.15113 | 2026-12-09 | P7-05、P8-05、P7-04、P8-03 |
+
 ### 2026-12-10（第 009 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
