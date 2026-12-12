@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-12（第 011 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [当闸门失效：AI Agent 中预工具中介的失效语义及其边界](2026-12-12/01-gate-failure-semantics.md) | arXiv 2612.16477（Dalian Maritime University） | 2026-12-10 | P5-02、P7-05、P8-02、P9-02 |
+| 2 | [找到并读对证据：Choquet 融合与问题门控证据聚光标注](2026-12-12/02-evidence-spotlighting.md) | arXiv 2612.17191（University of Nottingham） | 2026-12-10 | P2-04、P2-02、P2-03、P6-04 |
+| 3 | [只改搜索结果里最后那一步：提示词搜索的终选规则与一次预注册复制](2026-12-12/03-prompt-search-final-rule.md) | arXiv 2612.16329（Stanford / Capital Medical University / UCL） | 2026-12-10 | P6-02、P6-04、P1-08、P9-01 |
+| 4 | [ASSAY：在智能体失败之处检验执行架改动](2026-12-12/04-assay-harness-edits.md) | arXiv 2612.17171（University of Chicago / MIT / Stanford） | 2026-12-10 | P6-05、P6-03、P8-01、P9-02 |
+| 5 | [ATLAS：有界上下文下流式临床对话的议程追踪](2026-12-12/05-atlas-bounded-context.md) | arXiv 2612.16521（Hongik University / KETI） | 2026-12-10 | P2-05、P8-04、P2-06、P6-03 |
+
 ### 2026-12-11（第 010 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
