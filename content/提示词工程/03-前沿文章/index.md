@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-14（第 013 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [零信任通信平面：多 Agent 之间那条没人看守的消息通道](2026-12-14/01-agentguard-zero-trust-plane.md) | arXiv 2612.17184（Illinois State University / Southern Illinois University Carbondale） | 2026-12-10 | P7-01、P7-02、P8-07、P7-05 |
+| 2 | [在落点上控制：注入挡住之后，被拒绝的参数拿什么补](2026-12-14/02-sink-scoped-mint-recovery.md) | arXiv 2612.15592（Sungkyunkwan University） | 2026-12-07 | P7-02、P5-02、P7-05、P6-02 |
+| 3 | [KV 缓存不是一个实例的私产：把前缀复用当成全局预算问题](2026-12-14/03-core-kv-residency-prefix-eviction.md) | arXiv 2612.16206（Shenzhen Research Institute of Big Data） | 2026-12-10 | P2-07、P2-06、P9-03、P2-03 |
+| 4 | [压缩不是免费的：它先把前缀缓存作废，再让你重算](2026-12-14/04-carta-admission-compaction-eviction.md) | arXiv 2612.14381（Stony Brook University / New York University） | 2026-12-09 | P8-04、P2-09、P9-03、P2-07 |
+| 5 | [记住不等于记对：长程 Agent 会保住状态，却不去核对它](2026-12-14/05-remembering-not-being-right.md) | arXiv 2612.11030（Nanyang Technological University 等） | 2026-12-07 | P8-05、P8-04、P2-05、P6-06 |
+
 ### 2026-12-13（第 012 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
