@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-21（第 018 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [构建持久化 Agent 的六种模式](2026-12-21/04-persistent-agent-patterns.md) | LangChain Blog（Nathan Drezner） | 2026-12-19 | P8-05、P8-06、P2-05、P8-03、P7-02 |
+| 2 | [Mark Now, Sweep Later：前缀缓存下 LLM Agent 的上下文编辑调度](2026-12-21/01-mark-now-sweep-later.md) | arXiv 2612.28038（南洋理工大学 / 北京大学 等） | 2026-12-17 | P2-07、P2-06、P2-09、P9-03、P8-04 |
+| 3 | [Instruction Competition：行为引导的注意力信号用于层级感知提示词注入检测](2026-12-21/02-instruction-competition.md) | arXiv 2612.29076（复旦大学 / 上海电力大学 / 阿里巴巴 / 上海浦东密码研究院） | 2026-12-17 | P7-01、P7-02、P7-05、P6-02、P8-01 |
+| 4 | [DiffContext：风险受控的上下文压缩如何按输入自适应选预算](2026-12-21/03-diffcontext-adaptive-budgets.md) | arXiv 2612.28907（University of Macau） | 2026-12-17 | P8-04、P2-06、P2-09、P2-05、P6-02 |
+| 5 | [我们如何构建 raven-1：评测百万 token 级 Agent 轨迹](2026-12-21/05-raven-1-trajectory-evaluation.md) | LangChain Blog（LangChain Labs） | 2026-12-16 | P9-02、P8-04、P2-06、P9-03、P6-02 |
+
 ### 2026-12-19（第 017 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
