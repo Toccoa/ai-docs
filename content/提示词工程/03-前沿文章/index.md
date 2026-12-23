@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-23（第 019 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [自我延续的提示词注入：上下文语言模型的后缀缓存陈旧性](2026-12-23/01-self-persisting-prompt-injection.md) | arXiv 2612.36131（Setloop.io） | 2026-12-22 | P2-07、P2-09、P7-01、P7-02、P8-04 |
+| 2 | [残差引导的因果路径及其与提示词防御的互补性：混合专家模型中的间接提示词注入](2026-12-23/02-causal-pathways-residual-steering.md) | arXiv 2612.34443（Okayama University of Science） | 2026-12-21 | P7-01、P7-02、P0-03、P7-05、P6-02 |
+| 3 | [KiroLean：面向 Agent 执行架中上下文、记忆与工具使用的 Lean 可检验契约](2026-12-23/03-kirolean-harness-contracts.md) | arXiv 2612.33911（AWS AI Labs / NVIDIA） | 2026-12-21 | P2-03、P2-05、P5-02、P7-05、P8-02 |
+| 4 | [RepeatMem：长程 Agent 记忆里面向范围完备查询的范围感知检索](2026-12-23/04-repeatmem-scope-aware-memory.md) | arXiv 2612.34253（KAIST） | 2026-12-21 | P2-03、P2-05、P2-09、P8-05、P6-02 |
+| 5 | [为编码 Agent 构建 CLI：工具接口要给 Agent 什么](2026-12-23/05-cli-for-coding-agents.md) | LangChain Blog（LangSmith） | 2026-12-17 | P5-02、P5-03、P5-05、P9-03、P1-07 |
+
 ### 2026-12-21（第 018 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
