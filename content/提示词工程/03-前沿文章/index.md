@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-24（第 020 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [BeliefGraph：写入时的跨主题冲突检测与消解](2026-12-24/01-beliefgraph-write-time-conflict.md) | arXiv 2612.36217（Amazon） | 2026-12-22 | P8-05、P2-05、P7-02、P6-02、P6-06、P8-07 |
+| 2 | [思维链可控性评估被严重引出不足](2026-12-24/02-cot-controllability-underelicited.md) | arXiv 2612.35873（Redwood Research） | 2026-12-21 | P6-02、P6-06、P3-02、P9-02、P8-08 |
+| 3 | [HoneyAgent：欺骗式绊线何时能暴露被劫持的 LLM Agent](2026-12-24/03-honeyagent-deception-tripwires.md) | arXiv 2612.36015（Laurentian University / Centennial College） | 2026-12-21 | P7-01、P7-02、P5-02、P2-03、P6-02 |
+| 4 | [DepthGate：面向指令-数据分离的深度感知门控引导](2026-12-24/04-depthgate-instruction-data.md) | arXiv 2612.36208（华中科技大学 / 新加坡国立大学） | 2026-12-22 | P7-02、P7-04、P2-02、P5-03、P6-02 |
+| 5 | [RAG 流水线的变异测试：系统提示词是首要的落地机制](2026-12-24/05-rag-mutation-testing-grounding.md) | arXiv 2612.37218（AI4I / 那不勒斯腓特烈二世大学） | 2026-12-22 | P2-03、P2-02、P6-04、P6-02、P8-02 |
+
 ### 2026-12-23（第 019 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
