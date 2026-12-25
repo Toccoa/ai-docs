@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-25（第 021 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [Glass-Box Your Compaction：用图编辑解释与控制工作记忆](2026-12-25/01-glass-box-compaction.md) | arXiv 2612.37982（University of Wisconsin–Madison） | 2026-12-22 | P8-04、P2-06、P2-09、P5-03、P9-03、P6-06 |
+| 2 | [Right Paper, Wrong Answer：论文找对，为什么仍答错](2026-12-25/02-right-paper-wrong-answer.md) | arXiv 2612.38531（Hacettepe University） | 2026-12-23 | P2-04、P2-02、P6-02、P6-04、P6-06、P1-07 |
+| 3 | [把模型自己的闭卷答案写进提示词：救谁，又害谁](2026-12-25/03-own-answer-hidden-cost.md) | arXiv 2612.39682（Higher Colleges of Technology） | 2026-12-23 | P2-04、P2-03、P8-05、P6-02、P6-06、P9-02 |
+| 4 | [BabelTox：工具投毒防御读译文，Agent 却读原文](2026-12-25/04-babeltox-tool-poisoning.md) | arXiv 2612.39352（VIT / IIT (BHU) Varanasi） | 2026-12-23 | P5-02、P7-01、P7-02、P5-03、P9-05、P6-04、P7-05 |
+| 5 | [Reversal Blocking：哪些步骤必须留在思维链里](2026-12-25/05-reversal-blocking-cot.md) | arXiv 2612.38583（Shanghai Artificial Intelligence Laboratory） | 2026-12-23 | P3-01、P3-02、P3-07、P0-02、P2-02、P5-06 |
+
 ### 2026-12-24（第 020 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
