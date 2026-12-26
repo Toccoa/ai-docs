@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-26（第 022 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [Surface、Pairwise 还是 Joint：什么时候该升级上下文选择查询](2026-12-26/01-certified-escalation.md) | arXiv 2612.41020（中国科学院自动化研究所 / 卡内基梅隆大学） | 2026-12-24 | P2-03、P2-09、P2-06、P2-04、P8-04、P6-02、P6-04 |
+| 2 | [Memory Is Not Permission：记忆不是权限，敏感工具参数要有授权收据](2026-12-26/02-memory-not-permission.md) | arXiv 2612.40629（MAIVER，上海） | 2026-12-24 | P8-05、P7-05、P2-08、P7-01、P7-02、P2-05、P8-07、P5-02 |
+| 3 | [跨载体组合攻击：单件都过审，拼起来就越界](2026-12-26/03-cross-carrier-attacks.md) | arXiv 2612.41397（西安交通大学 / 香港科技大学） | 2026-12-24 | P8-06、P5-02、P8-05、P7-01、P7-02、P7-05、P2-03、P8-02 |
+| 4 | [Compare the Effects, Not the Run：用「有类型的效果」给提示词注入做蜕变测试](2026-12-26/04-typed-effect-metamorphic.md) | arXiv 2612.40396（布莱金厄理工学院 BTH） | 2026-12-24 | P7-01、P7-02、P7-04、P6-02、P6-04、P6-05、P5-03 |
+| 5 | [What You Don't See Is What You Run：Agent 跑过却没交出来的代码](2026-12-26/05-ephemeral-software.md) | arXiv 2612.41217（Universidad Internacional de La Rioja） | 2026-12-24 | P9-02、P5-03、P8-02、P7-01、P7-02、P7-05、P1-07 |
+
 ### 2026-12-25（第 021 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
