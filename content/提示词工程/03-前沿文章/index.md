@@ -12,6 +12,16 @@
 
 ## 按日期
 
+### 2026-12-27（第 023 期）
+
+| # | 文章 | 来源 | 日期 | 挂接 |
+|---|---|---|---|---|
+| 1 | [授权保持的上下文：AI Agent 的请求生命周期](2026-12-27/01-authorization-preserving-context.md) | arXiv 2612.40743（Accentrust / Georgia Institute of Technology / University of Illinois Urbana-Champaign） | 2026-12-24 | P2-03、P2-05、P7-02、P7-05、P8-04、P8-07、P0-03、P7-01 |
+| 2 | [删除之后还剩什么：拆解 Agent 记忆的删除残留](2026-12-27/02-deletion-residue-agent-memory.md) | arXiv 2612.41075（Independent Researcher, China / Mohamed bin Zayed University of Artificial Intelligence） | 2026-12-24 | P8-05、P2-05、P2-08、P8-04、P6-02、P6-04 |
+| 3 | [机器人 Agent 何时该忘：清空对话的收益与代价](2026-12-27/03-when-robot-agents-forget.md) | arXiv 2612.41181（Harbin Institute of Technology, Shenzhen / University of Science and Technology of China） | 2026-12-24 | P2-05、P2-08、P2-09、P8-04、P6-04、P6-06、P9-02 |
+| 4 | [先问还是先搜：固定搜索预算下的澄清时机](2026-12-27/04-clarification-timing-search-budget.md) | arXiv 2612.41080（Independent Researcher, China / Mohamed bin Zayed University of Artificial Intelligence） | 2026-12-24 | P8-08、P2-09、P2-03、P2-04、P6-04、P6-02 |
+| 5 | [用元认知提示词重新平衡 LLM 的探索与利用](2026-12-27/05-metacognition-prompts-exploration.md) | arXiv 2612.40806（The Hong Kong Polytechnic University / McGill University / Mila / Renmin University of China / Macao Polytechnic University） | 2026-12-24 | P3-01、P3-02、P3-06、P3-07、P6-04、P1-07 |
+
 ### 2026-12-26（第 022 期）
 
 | # | 文章 | 来源 | 日期 | 挂接 |
