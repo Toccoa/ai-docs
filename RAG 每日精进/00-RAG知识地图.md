@@ -229,6 +229,7 @@
 | 2027-01-07 | arXiv:2611.36485；arXiv:2604.08595 | **①生成器会抄原文骗 faithfulness**：copy rate 0.99；RAGAS Faithfulness 对 28–41% 的抄答案给不出分；PubMedQA 自述答案 0.21 vs 0.51。**②temperature 是松紧旋钮**：不改善排序，但幻觉通过率 11–17%→31–39%。 | 前沿插入（复习 R7-02/R7-03） |
 | 2027-01-08 | arXiv:2608.20627；arXiv:2611.03725 | **①干预式归因**：指定 hop 注入故障后 coverage 诊断 hop1 0.91 / hop2-3 0.00，96% 全判 hop1。**②无参考日志级定位**：RAGLog F1 0.73（自然）/0.84（注入），5s/$0.005；答错 run 的 71% 在生成器前已有故障。 | 前沿插入（复习 R7-04/R7-05） |
 | 2027-01-09 | arXiv:2610.10142；arXiv:2609.25408；arXiv:2607.27353；EMNLP 2026 2026.emnlp-main.1533 | **①trial-level surrogacy**：eval 与人类一致 ≠ 能免 A/B；183 个 Upworthy 干预上关系弱、门控全送 A/B；LLM judge 的 arm-dependent accuracy 可反转符号。**②离线复合信号**：489 对对比、113 对主检验 F1 81.1% vs 34.3%，零方向判错。**③LayerRAG-Bench**：9 种故障；schema 归一化 0.000→0.913，但 stale / missing tool output / denied / wrong session 修不了；groundedness-only 假阳性。**④TrustRAG**：unauthorized leakage / stale citation / unsupported answers 三种治理失败。 | 前沿插入（复习 R7-06/R7-07） |
+| 2027-01-10 | EMNLP 2026 Industry 2026.emnlp-industry.40；arXiv:2612.32710；arXiv:2608.07899；arXiv:2608.14680 | **①纵向评测**：静态测试集静默过期，分不开 system drift / corpus drift；longitudinal-unaware 报召回 −25.7 点，**answer-invariant 配对比较 → 无回归**。**②agent bug 解剖**：303 个 bug，**编排代码控制/数据逻辑故障最大根因组**，**静默失败最常见**。**③TelemetrySuffBench**：全量 telemetry origin Top-1 33.8–97.2%；metadata/OTel 视图检测 F1 99.5–100% 但 origin ≤0.5%。**④AgentChaosBench**：275 trace、10 类故障，≤14B top-1 13.6–19.2%，前沿 24.8%。 | 前沿插入（复习 R7-08/R8-01） |
 
 ## 维护规则
 
